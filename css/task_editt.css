@@ -1,0 +1,223 @@
+@font-face {
+  font-family: 'Pixeled';
+  src: url('../assets/fonts/Pixeled.ttf') format('truetype');
+}
+
+body {
+  margin: 0;
+  font-family: 'Pixeled', monospace;
+  background: #f5f0dc;
+  color: #5c4433;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.workspace-row {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  margin-bottom: 4px;
+}
+
+.workspace-photo {
+  width: 10px;
+  height: 15px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-right: 0px;
+  border: 2px solid #b8a48a;
+  background: #fff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px 48px;
+  background: #f5f0dc;
+}
+
+.task-edit-title {
+  color: #311F13;
+  font-size: 20px;
+  font-family: 'Pixeled', monospace;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.task-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.task-edit-desc {
+  font-family: 'Pixeled', monospace;
+  font-size: 8px;
+  color: #5c4433;
+  background: #f5f0dc;
+  border: none;
+  resize: none;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.task-edit-action-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.edit-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 8px;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  transition: background 0.2s;
+}
+
+.edit-action:hover,
+.edit-action:focus {
+  background: #d1bfa3;
+  border-radius: 6px;
+}
+
+.task-edit-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.edit-meta i {
+  font-size: 30px;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.edit-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 8px;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0 8px;
+  transition: background 0.2s;
+  border-radius: 6px;
+}
+
+.edit-meta.urgent {
+  font-weight: bold;
+}
+
+.edit-meta:hover,
+.edit-meta:focus {
+  background: #d1bfa3;
+}
+
+.task-edit-btn-row {
+  display: flex;
+  align-items: center;
+  font-size: 8px;
+  font-family: 'Pixeled', monospace;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: -85px;
+}
+
+select#priority_tugas {
+  font-family: 'Pixeled', monospace;
+    background-color: #f7f3e8;
+    border: 2px solid #4a3d36;
+    padding: 6px;
+    color: #4a3d36;
+    font-size: 8px;
+    border-radius: 4px;
+    outline: none;
+    box-shadow: inset 2px 2px 0 #d2cbb6;
+    width: auto;
+    cursor: pointer;
+}
+
+input[type="datetime-local"] {
+    font-family: 'Pixeled', monospace;
+    background-color: #f7f3e8;
+    border: 2px solid #4a3d36;
+    padding: 6px;
+    color: #4a3d36;
+    font-size: 8px;
+    border-radius: 4px;
+    outline: none;
+    box-shadow: inset 2px 2px 0 #d2cbb6;
+    width: auto;
+    cursor: pointer;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(30%) sepia(60%) saturate(500%) hue-rotate(0deg);
+    cursor: pointer;
+}
+
+
+.edit-btn {
+  display: flex;
+  font-family: 'Pixeled', monospace;
+  font-size: 8px;
+  color: #916953;
+  border: none;
+  padding: 20px 48px;
+  width: fit-content;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.edit-btn:focus {
+  outline: none;
+}
+
+.update-btn {
+  background: url('../assets/images/bg_update.png') no-repeat center/cover;
+  color: #8d7b6a;
+  font-size: 8px;
+  font-family: 'Pixeled', monospace;
+  padding: 2px 24px;
+  margin-left: 700px;
+  margin-top: 0px;
+  display: inline-block;
+  letter-spacing: 1px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: url('../assets/images/bg_cancel.png') no-repeat center/cover;
+  color: #8d7b6a;
+  font-size: 8px;
+  font-family: 'Pixeled', monospace;
+  padding: 2px 30px;
+  margin-left: 8px;
+  margin-top: 0px;
+  display: inline-block;
+  letter-spacing: 1px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

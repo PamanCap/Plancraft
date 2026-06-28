@@ -1,0 +1,141 @@
+.add-task-popup-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(150, 107, 87, 0.95);
+  z-index: 2000;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-task-popup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.add-task-panel {
+  background: #966B57;
+  color: #fffbe6;
+  font-family: 'Press Start 2P', cursive;
+  padding: 28px 36px 22px 36px;
+  min-width: 600px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.add-task-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 0;
+}
+
+.add-task-title, .add-task-desc {
+  font-size: 1.3em;
+  background: transparent;
+  border: none;
+  color: #fffbe6;
+  font-family: 'Press Start 2P', cursive;
+  outline: none;
+  margin-bottom: 2px;
+  font-variant: small-caps;
+  letter-spacing: 1px;
+  width: 100%;
+}
+
+.add-task-desc {
+  font-size: 0.9em;
+  color: #e7d6c1;
+}
+
+.add-task-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.add-task-select {
+  background: transparent;
+  color: #fffbe6;
+  border: none;
+  border-bottom: 2px solid #fffbe6;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.85em;
+  padding: 4px 8px;
+  outline: none;
+  appearance: none;
+  min-width: 120px;
+}
+
+.add-task-deadline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-task-deadline img {
+  width: 18px;
+  height: 18px;
+}
+
+.add-task-date {
+  background: transparent;
+  color: #fffbe6;
+  border: none;
+  border-bottom: 2px solid #fffbe6;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.85em;
+  padding: 4px 8px;
+  outline: none;
+  min-width: 110px;
+}
+
+.add-task-attach {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.add-task-attach img {
+  width: 24px;
+  height: 24px;
+}
+
+.add-task-btn {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.95em;
+  padding: 8px 24px;
+  border: none;
+  margin-left: 8px;
+  cursor: pointer;
+  background: #fffbe6;
+  color: #966B57;
+  clip-path: polygon(
+    0 8px, 8px 0, calc(100% - 8px) 0, 100% 8px,
+    100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px)
+  );
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 0 #bca78c;
+}
+
+.add-task-btn.cancel {
+  background: #bca78c;
+  color: #fffbe6;
+}
+
+.add-task-btn.add:hover {
+  background: #e7d6c1;
+}
+
+.add-task-btn.cancel:hover {
+  background: #a98c6c;
+}

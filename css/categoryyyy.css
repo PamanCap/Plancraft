@@ -1,0 +1,278 @@
+.main-content {
+  flex: 1;
+  padding: 40px 48px;
+  background: #f5f0dc;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.breadcrumb {
+  font-size: 8px;
+  color: #8d7b6a;
+  margin-bottom: 1px;
+  font-family: 'Pixeled', monospace;
+}
+
+.breadcrumb-current {
+  color: #5c4433; 
+}
+
+
+.ddropdown {
+  position: relative;
+  display: inline-block;
+  margin-left: -0.2rem;
+  margin-bottom: 20px;
+  font-family: 'Pixeled', monospace;
+  z-index: 10;
+}
+
+.ddropdown-button {
+  background-color: #e5dac7;
+  color: #5c4433;
+  padding: 6px 12px;
+  font-size: 10px;
+  border: 1px solid #b8a48a;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, border 0.2s;
+  font-family: 'Pixeled', monospace;
+}
+
+.ddropdown-button:hover {
+  background-color: #d1bfa3;
+  border-color: #a98b7a;
+  text-decoration: none;
+}
+
+.ddropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f4f0e3;
+  min-width: 220px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #b8a48a;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 5px;
+  z-index: 1000;
+}
+
+.ddropdown-content select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+  background-color: #fff;
+  border: 1px solid #b8a48a;
+  border-radius: 4px;
+  font-size: 9px;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+  appearance: none;
+}
+
+.ddropdown-content select:focus {
+  outline: none;
+  border-color: #a98b7a;
+}
+
+.ddropdown.active .ddropdown-content {
+  display: block;
+}
+
+.cancel-filter-btn {
+  background-color: #b8a48a;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 9px;
+  cursor: pointer;
+  font-family: 'Pixeled', monospace;
+  transition: background-color 0.2s ease;
+  display: inline-block;
+}
+
+.cancel-filter-btn:hover {
+  background-color: #8d7b6a;
+}
+
+.submit-filter-btn {
+  background-color: #5c4433;
+  color: #f5f0dc;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 9px;
+  cursor: pointer;
+  font-family: 'Pixeled', monospace;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  display: inline-block;
+  margin-left: 8px;
+}
+
+.submit-filter-btn:hover {
+  background-color: #443322;
+  transform: scale(1.02);
+}
+
+
+
+
+.category-title {
+  font-size: 20px;
+  font-family: 'Pixeled', monospace;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.edit {
+  font-size: 30px;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.category-date-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 8px;
+  margin-bottom: 10px;
+}
+
+.category-date {
+  font-size: 10px;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+}
+
+.category-date-dropdown i {
+  vertical-align: middle;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.task-section {
+  margin-top: 10px;
+}
+
+.task-date-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8px;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+  margin-top: 18px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid #b8a48a;
+  padding-bottom: 2px;
+}
+
+.task-list {
+  margin-bottom: 10px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #b8a48a;
+  padding: 8px 0;
+  font-size: 8px;
+  gap: 12px;
+}
+
+.task-checkbox {
+  width: 14px;
+  height: 14px;
+  margin-right: 8px;
+  accent-color: #b8a48a;
+}
+
+.task-checkbox {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid #000;
+  border-radius: 3px;
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.task-checkbox:checked {
+  background-color: #000;
+  border: 1px solid #000;
+}
+
+.task-checkbox:checked::after {
+  content: "";
+  display: block;
+  width: 0.5rem;
+  height: 0.25rem;
+  border: solid #fff;
+  border-width: 0 0 2px 2px;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+.task-title {
+  flex: 1;
+  font-family: 'Pixeled', monospace;
+}
+
+.task-user {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 8px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  background: #a98b7a;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.task-deadline {
+  min-width: 40px;
+  text-align: right;
+  font-family: 'Pixeled', monospace;
+}
+
+.task-deadline-label {
+  min-width: 60px;
+  text-align: right;
+  color: #5c4433;
+  font-family: 'Pixeled', monospace;
+}
+
+.add-task i{
+  font-size: 18px;
+}
+
+.add-task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #5c4433;
+  background: none;
+  border: none;
+  font-family: inherit;
+  padding: 8px 0;
+  width: fit-content;
+  transition: background 0.2s;
+  font-size: 8px;
+}
+
+.add-task:hover {
+  background: #d1bfa3;
+}
